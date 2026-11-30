@@ -1,4 +1,4 @@
-// Menú hamburguesa (todas las páginas)
+
 var btnMenu = document.getElementById('btn-menu');
 var navegacion = document.getElementById('navegacion');
 var menuAbierto = false;
@@ -24,7 +24,7 @@ if (btnMenu && navegacion) {
   }
 }
 
-// Módulo: Sesión en vivo (pages/index.html)
+
 var btnValidarInicio = document.getElementById('btn-validar-inicio');
 if (btnValidarInicio) {
   var sesionValidada = false;
@@ -101,7 +101,7 @@ if (btnValidarInicio) {
   });
 }
 
-// Módulo: Registro de molestias (pages/index.html)
+
 var formMolestia = document.getElementById('form-molestia');
 if (formMolestia) {
   var nivelMolestia = document.getElementById('nivel-molestia');
@@ -120,7 +120,7 @@ if (formMolestia) {
   });
 }
 
-// Módulo: Progreso y Gamificación (pages/index.html)
+
 var btnSumarRacha = document.getElementById('btn-sumar-racha');
 if (btnSumarRacha) {
   var rachaDias = 6;
@@ -149,7 +149,7 @@ if (formExperiencia) {
   });
 }
 
-// Módulo: Panel Clínico - Fisioterapeutas (pages/fisioterapeutas.html)
+
 var tablaPacientes = document.getElementById('tabla-pacientes');
 var filtroRiesgo = document.getElementById('filtro-riesgo');
 
@@ -234,7 +234,7 @@ if (inputBuscar && listaBiblio) {
   renderizarBiblioteca('');
 }
 
-// Módulo: Ajustes y Accesibilidad (pages/ajustes.html)
+
 var contrasteActivo = false;
 var textoGrandeActivo = false;
 
@@ -268,7 +268,7 @@ if (btnGuardarAjustes) {
   });
 }
 
-// Módulo: Acceso por perfil (pages/index.html)
+
 var formAcceso = document.getElementById('form-acceso');
 if (formAcceso) {
   var correoUsuario = document.getElementById('correo-usuario');
